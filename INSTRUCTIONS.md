@@ -19,7 +19,7 @@ make run     # match the sample deposits
 make test    # unit, control and engine-eval tests
 ```
 
-Then open the folder in Claude Code and run `/apply-cash`. When you are ready to approve a run, use `make approve` (see the `Makefile` and `README.md` for the arguments). Run `make status` to see a run's state.
+Then open the folder in Claude Code and run `/apply-cash`. When you are ready to approve a run, run `make approve APPROVER="Your Name"`. Run `make status` to see a run's state.
 
 
 ## Troubleshooting
