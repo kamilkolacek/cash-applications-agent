@@ -9,6 +9,13 @@ Part of an order-to-cash series alongside
 [bs-recon-agent](https://github.com/kamilkolacek/bs-recon-agent) and
 [cash-forecast-agent](https://github.com/kamilkolacek/cash-forecast-agent).
 
+## Watch it run
+
+[Watch the narrated step-by-step video](media/Cash%20Application%20Agent%20Step-by-Step%20Video.mp4)
+(2 min 25 s): one day's cash application for the fictional Lumina Streaming, from the bank
+tie-out to the approval step. The screens are mock-ups of the repo's synthetic sample data, and
+every figure comes from a run of the code. The voice is Kokoro (Apache 2.0).
+
 **See it first:** the [approver summary](docs/examples/sample_run/summary.md), the
 [recommendations with rationale](docs/examples/sample_run/resolutions.json), the
 [independent review](docs/examples/sample_run/review.md), and the
