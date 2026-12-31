@@ -130,6 +130,10 @@ two-invoice match.
 | `state.json`, `audit.jsonl` | Lifecycle state and the audit trail |
 | `erp_import.csv`, `approval.json` | Only after a person approves |
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from a fresh run on the sample data, each as a PDF: an executive memo to the CFO and Controller, a controls and risk memo, a board presentation, a two-page cash application dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
 ## Author
 
 Built by [Kamil Kolacek](https://www.linkedin.com/in/kamil-kolacek), Finance
